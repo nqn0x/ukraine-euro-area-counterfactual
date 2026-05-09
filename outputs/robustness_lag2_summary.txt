@@ -1,0 +1,14 @@
+ROBUSTNESS CHECK - FIXED LAG 2
+========================================================================
+
+Mean actual y/y inflation        : 11.983
+Mean raw counterfactual y/y      : 12.243
+Mean weighted counterfactual y/y : 10.116
+
+Episode averages
+  2008-2009 actual / weighted CF
+    20.637 / 16.205  -> counterfactual is lower
+  2014-2015 actual / weighted CF
+    30.302 / 11.661  -> counterfactual is lower
+  2022-2023 actual / weighted CF
+    16.700 / 25.059  -> counterfactual is higher
